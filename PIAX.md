@@ -1,5 +1,5 @@
 # PIAX
-A middleware for distributed agents
+PIAX is a middleware to construct applications using distributed agents.
 
 * Design principles
 * Programming Guide
