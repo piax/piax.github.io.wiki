@@ -1,4 +1,5 @@
-# What is PIAX?
+# PIAX
+A middleware for distributed agents
 
 * Design principles
 * Programming Guide
