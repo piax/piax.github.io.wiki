@@ -6,7 +6,6 @@
 * Reference Manual
 * FAQ
 * Publications
-
 * Downloads
 * License
 * Contact
